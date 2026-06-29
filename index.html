@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тихая гавань — книжный магазин</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <a class="logo" href="#">
+    <img src="./images/1111.png" alt="Логотип книги" class="logo-icon"></img>
+    <div class="logo-text">
+      <strong>Тихая гавань</strong>
+      <span>книжный магазин</span>
+    </div>
+  </a>
+
+  <nav>
+    <a href="#">Каталог</a>
+    <a href="#">О магазине</a>
+    <a href="#">Доставка и оплата</a>
+    <a href="#">Контакты</a>
+  </nav>
+
+  <div class="header-icons">
+    <svg viewBox="0 0 24 24" stroke-width="1.5">
+      <circle cx="11" cy="11" r="7"/>
+      <path d="M16.5 16.5 21 21" stroke-linecap="round"/>
+    </svg>
+    <svg viewBox="0 0 24 24" stroke-width="1.5">
+      <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+      <circle cx="12" cy="7" r="4"/>
+    </svg>
+    <div class="cart-wrap">
+      <svg viewBox="0 0 24 24" stroke-width="1.5">
+        <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+        <line x1="3" y1="6" x2="21" y2="6"/>
+        <path d="M16 10a4 4 0 0 1-8 0"/>
+      </svg>
+      <div class="cart-badge">0</div>
+    </div>
+    <button class="menu-btn" aria-label="Меню">
+      <svg viewBox="0 0 24 24" width="22" height="22" stroke="#3D2314" stroke-width="1.5" fill="none">
+        <line x1="3" y1="6" x2="21" y2="6"/>
+        <line x1="3" y1="12" x2="21" y2="12"/>
+        <line x1="3" y1="18" x2="21" y2="18"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <h1>Тихая гавань</h1>
+    <p class="hero-subtitle">Место, где книги создают уют.</p>
+    <p class="hero-desc">Мы собираем истории, которые согревают,вдохновляют и остаются с вами надолго.</p>
+    <a href="#catalog" class="btn-primary">
+        <img src="./images/logo-ligth.svg" alt="Logo-ligth" class="icon-btn"></img>
+      Перейти в каталог
+    </a>
+  </div>
+</section>
+
+<!-- CATALOG -->
+<section class="catalog" id="catalog">
+  <div class="catalog-header">
+    <div class="catalog-eyebrow">Каталог</div>
+    <h2>Популярные книги</h2>
+    <div class="catalog-divider">
+        <img src="./images/Веточка 2-fotor-bg-remover-20260629232816.png" alt="Веточка" class="catalog-img"></img>
+    </div>
+  </div>
+
+  <div class="books-grid">
+
+    <div class="book-card">
+      <div class="book-placeholder" style="background: #D4C4A8;">
+        <img src="./images/Мастер и Маргарита.png"></img>
+      </div>
+      <div class="book-info">
+        <div class="book-title">Мастер и маргарита</div>
+        <div class="book-author">Михаил Булгаков</div>
+        <div class="book-price">650 руб.</div>
+        <button class="btn-buy">
+          <img src="./images/Корзина.svg" alt="Корзина" class="btn-buy-img"></img>
+          Купить
+        </button>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <div class="book-placeholder" style="background: #D4C4A8;">
+        <img src="./images/Маленький принц.png"></img>
+      </div>
+      <div class="book-info">
+        <div class="book-title">Маленький принц</div>
+        <div class="book-author">Антуан де Сент-Экзюпери</div>
+        <div class="book-price">450 руб.</div>
+        <button class="btn-buy">
+          <img src="./images/Корзина.svg" alt="Корзина" class="btn-buy-img"></img>
+          Купить
+        </button>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <div class="book-placeholder" style="background: #D4C4A8;">
+        <img src="./images/Скотный двор.png"></img>
+      </div>
+      <div class="book-info">
+        <div class="book-title">Скотный двор</div>
+        <div class="book-author">Джордж Оурвел</div>
+        <div class="book-price">350 руб.</div>
+        <button class="btn-buy">
+          <img src="./images/Корзина.svg" alt="Корзина" class="btn-buy-img"></img>
+          Купить
+        </button>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <div class="book-placeholder" style="background: #D4C4A8;">
+        <img src="./images/Заглушка.png"></img>
+      </div>
+      <div class="book-info">
+        <div class="book-title">Убить пересмешника</div>
+        <div class="book-author">Харпер Ли</div>
+        <div class="book-price">500 руб.</div>
+        <button class="btn-buy">
+          <img src="./images/Корзина.svg" alt="Корзина" class="btn-buy-img"></img>
+          Купить
+        </button>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <div class="book-placeholder" style="background: #D4C4A8;">
+        <img src="./images/Вино из одуванчиков.png"></img>
+      </div>
+      <div class="book-info">
+        <div class="book-title">Вино из одуванчика</div>
+        <div class="book-author">Рэй Бредбери</div>
+        <div class="book-price">480 руб.</div>
+        <button class="btn-buy">
+          <img src="./images/Корзина.svg" alt="Корзина" class="btn-buy-img"></img>
+          Купить
+        </button>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <div class="book-placeholder" style="background: #D4C4A8;">
+        <img src="./images/Заглушка.png"></img>
+      </div>
+      <div class="book-info">
+        <div class="book-title">Преступление и наказание</div>
+        <div class="book-author">Федор Достоевский</div>
+        <div class="book-price">620 руб.</div>
+        <button class="btn-buy">
+          <img src="./images/Корзина.svg" alt="Корзина" class="btn-buy-img"></img>
+          Купить
+        </button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo">
+            <img src="./images/iconizer-1111.svg" alt="Логотип книги" class="logo-icon"></img>
+        <div class="logo-text">
+          <strong>Тихая гавань</strong>
+          <span>книжный магазин</span>
+        </div>
+      </div>
+      <p class="footer-desc">Уютный книжный магазин с душевной атмосферой и любовью к чтению.</p>
+      <div class="social-links">
+        <img src="./images/iconizer-Logo-2.svg" alt="Иконки" class="social-img"></img>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Информация</h4>
+      <ul>
+        <li><a href="#">О магазине</a></li>
+        <li><a href="#">Доставка и оплата</a></li>
+        <li><a href="#">Возврат и обмен</a></li>
+        <li><a href="#">Контакты</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Помощь</h4>
+      <ul>
+        <li><a href="#">Как сделать заказ</a></li>
+        <li><a href="#">Способы оплаты</a></li>
+        <li><a href="#">Доставка</a></li>
+        <li><a href="#">Частые вопросы</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Контакты</h4>
+      <ul>
+        <li><a href="#">+7 (999) 123-45-67</a></li>
+        <li><a href="#">info@tihaya-gavan.ru</a></li>
+        <li><a href="#">г. Москва, ул. Книжная, 7</a></li>
+        <li><a href="#">Ежедневно с 10:00 до 20:00</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2024 Тихая гавань. Все права защищены.</span>
+    <span>Политика конфиденциальности</span>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('.footer-col h4').forEach(h4 => {
+    h4.addEventListener('click', () => {
+      if (window.innerWidth > 768) return;
+      h4.parentElement.classList.toggle('open');
+    });
+  });
+</script>
+
+</body>
+</html>
